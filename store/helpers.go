@@ -6,7 +6,7 @@ import (
 )
 
 func (s *Store) GetAllTodo() []TodoRes {
-	var todos []TodoRes
+	todos := []TodoRes{}
 
 	for todoKey := range s.db {
 		todoVal := s.db[todoKey]
